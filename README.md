@@ -21,7 +21,7 @@ A friendly setup script that creates a safe, restricted user account for childre
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/yourusername/UbuntuForKids.git
+   git clone https://github.com/nimzi/UbuntuForKids.git
    cd UbuntuForKids
    ```
 
